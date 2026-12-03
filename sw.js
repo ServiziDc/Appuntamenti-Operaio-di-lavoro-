@@ -1,7 +1,7 @@
 // Service Worker - Appuntamenti Operaio di Lavoro (app dedicata operai)
 // Strategia network-first: prende sempre la versione online,
 // usa la cache solo se sei offline.
-var CACHE = 'appuntamenti-operaio-v24';
+var CACHE = 'appuntamenti-operaio-v25';
 var BASE = '/Appuntamenti-Operaio-di-lavoro-/';
 var CORE = [
   BASE,
